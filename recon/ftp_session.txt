@@ -1,0 +1,21 @@
+Connected to 10.129.1.15.
+220 (vsFTPd 3.0.3)
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+229 Entering Extended Passive Mode (|||45862|)
+150 Here comes the directory listing.
+-rw-r--r--    1 ftp      ftp            33 Jun 08  2021 allowed.userlist
+-rw-r--r--    1 ftp      ftp            62 Apr 20  2021 allowed.userlist.passwd
+226 Directory send OK.
+local: allowed.userlist remote: allowed.userlist
+229 Entering Extended Passive Mode (|||45945|)
+150 Opening BINARY mode data connection for allowed.userlist (33 bytes).
+226 Transfer complete.
+33 bytes received in 00:00 (0.16 KiB/s)
+local: allowed.userlist.passwd remote: allowed.userlist.passwd
+229 Entering Extended Passive Mode (|||49716|)
+150 Opening BINARY mode data connection for allowed.userlist.passwd (62 bytes).
+226 Transfer complete.
+62 bytes received in 00:00 (0.28 KiB/s)
+221 Goodbye.
